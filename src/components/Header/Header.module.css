@@ -1,0 +1,136 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid #d5dce5;
+  box-shadow: 0 2px 8px rgb(35 55 80 / 5%);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 68px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 10px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  font-family: var(--font-pixel);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-blue);
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+
+.brandPixel {
+  width: 14px;
+  height: 14px;
+  background-color: var(--color-orange);
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.navLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  font-family: var(--font-pixel);
+  font-size: 12px;
+  color: var(--text-primary);
+  text-decoration: none;
+  padding: 6px 4px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.navLink:hover {
+  color: var(--color-orange);
+  border-bottom-color: var(--color-orange);
+}
+
+.ctaButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  font-family: var(--font-pixel);
+  font-size: 12px;
+  color: #ffffff;
+  background-color: var(--color-orange);
+  border: 1px solid #cbd4e0;
+  border-radius: 7px;
+  box-shadow: var(--shadow-blue-sm);
+  text-decoration: none;
+  touch-action: manipulation;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.ctaButton:hover {
+  background-color: var(--color-orange-hover);
+  transform: translate(-1px, -1px);
+}
+
+.ctaButton:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--color-blue);
+}
+
+@media (max-width: 680px) {
+  .inner {
+    gap: 8px;
+    min-height: 58px;
+  }
+
+  .brand {
+    font-size: 11px;
+    gap: 7px;
+  }
+
+  .brandPixel {
+    width: 10px;
+    height: 10px;
+    box-shadow: none;
+  }
+
+  .nav {
+    gap: 8px;
+  }
+
+  .navLink {
+    font-size: 10px;
+    padding: 6px 5px;
+  }
+
+  .ctaLabel {
+    display: none;
+  }
+
+  .ctaButton {
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 7px 9px;
+  }
+}
+
+@media (max-width: 460px) {
+  .brandSuffix {
+    display: none;
+  }
+}

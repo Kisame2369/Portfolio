@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#F3F5F7"/>
+  <rect x="110" y="60" width="980" height="630" rx="24" fill="#FFFFFF" stroke="#D9E0E8" stroke-width="2"/>
+  <path d="M134 60h932a24 24 0 0 1 24 24v68H110V84a24 24 0 0 1 24-24Z" fill="#31527F"/>
+  <circle cx="151" cy="108" r="8" fill="#C87550"/><circle cx="180" cy="108" r="8" fill="#E7EBF0"/><circle cx="209" cy="108" r="8" fill="#AFC0D8"/>
+  <text x="255" y="116" fill="#FFF" font-family="Arial,sans-serif" font-size="24" font-weight="600">Insurance Assistant</text>
+  <rect x="151" y="180" width="560" height="86" rx="18" fill="#EEF2F7"/>
+  <text x="181" y="216" fill="#29384A" font-family="Arial,sans-serif" font-size="21">Hello! I can help prepare your car</text>
+  <text x="181" y="246" fill="#29384A" font-family="Arial,sans-serif" font-size="21">insurance policy. Let's get started.</text>
+  <rect x="486" y="292" width="520" height="68" rx="18" fill="#F5ECE7"/>
+  <text x="518" y="334" fill="#6F493A" font-family="Arial,sans-serif" font-size="22">I want to get a new policy</text>
+  <rect x="151" y="386" width="610" height="86" rx="18" fill="#EEF2F7"/>
+  <text x="181" y="422" fill="#29384A" font-family="Arial,sans-serif" font-size="21">Please upload a photo of your vehicle</text>
+  <text x="181" y="452" fill="#29384A" font-family="Arial,sans-serif" font-size="21">registration document.</text>
+  <rect x="486" y="498" width="520" height="80" rx="18" fill="#F5ECE7"/>
+  <rect x="512" y="516" width="44" height="44" rx="10" fill="#C87550"/>
+  <path d="M535 526v24m-9-9 9 9 9-9" stroke="#FFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="573" y="543" fill="#6F493A" font-family="Arial,sans-serif" font-size="20" font-weight="600">vehicle-document.jpg</text>
+  <rect x="151" y="614" width="898" height="1" fill="#E4E8ED"/>
+  <text x="151" y="655" fill="#687789" font-family="Arial,sans-serif" font-size="18">Automated document review · Policy assistance</text>
+</svg>

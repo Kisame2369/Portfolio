@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#F6F7F9" />
+  <rect x="72" y="72" width="1056" height="486" rx="24" fill="#fff" stroke="#D5DCE5" stroke-width="2" />
+  <rect x="72" y="72" width="1056" height="82" rx="24" fill="#31527F" />
+  <path d="M72 130h1056v24H72z" fill="#31527F" />
+  <circle cx="112" cy="113" r="10" fill="#A85D3B" />
+  <circle cx="145" cy="113" r="10" fill="#fff" />
+  <circle cx="178" cy="113" r="10" fill="#A9BCE0" />
+  <rect x="132" y="216" width="144" height="144" rx="72" fill="#F5ECE7" />
+  <path d="M164 326v-76h17l40 48v-48h18v76h-17l-40-48v48z" fill="#A85D3B" />
+  <text x="320" y="278" fill="#0B1530" font-family="Arial, sans-serif" font-size="52" font-weight="700">Ivan Nesterenko</text>
+  <text x="320" y="336" fill="#31527F" font-family="Arial, sans-serif" font-size="28">React &amp; Full-Stack Developer</text>
+  <rect x="320" y="382" width="196" height="46" rx="8" fill="#A85D3B" />
+  <text x="344" y="412" fill="#fff" font-family="Arial, sans-serif" font-size="18" font-weight="700">PORTFOLIO</text>
+  <text x="132" y="490" fill="#465574" font-family="Arial, sans-serif" font-size="20">Selected projects · Live demos · Source code</text>
+</svg>

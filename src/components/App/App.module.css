@@ -1,0 +1,28 @@
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.footer {
+  margin-top: auto;
+  padding: 20px 0;
+  background-color: var(--color-blue);
+  color: #ffffff;
+  border-top: 3px solid var(--color-orange);
+}
+
+.footerInner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+}
+
+.footerMeta {
+  font-family: var(--font-pixel);
+  font-size: 11px;
+  color: #ffd3bd;
+}
